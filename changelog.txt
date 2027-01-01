@@ -1,0 +1,9 @@
+26.4.1 Changelog
+68.0
+====
+ - 68.0.4 Remove some workflows that used old tech
+ - 68.0.3 Fix OBJ models failing to bake with an index out of bounds
+ - 68.0.2 Add per-subproject versioning and skip-if-published publishing
+ - 68.0.1 Add note about loading errors to crash report
+ - 68.0.0 26.4.1 Update
+
