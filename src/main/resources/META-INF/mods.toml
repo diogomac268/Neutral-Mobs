@@ -7,7 +7,7 @@ showAsResourcePack=false
 
 [[mods]]
   modId="neutralmobs"
-  version=$"{file.jarVersion}"
+  version="${file.jarVersion}"
   displayName="Neutral Mobs"
   #updateJSONURL="https://files.minecraftforge.net/net/minecraftforge/forge/promotions_slim.json"
   displayURL="https://minecraftforge.net"
