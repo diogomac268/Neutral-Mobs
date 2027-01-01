@@ -24,7 +24,7 @@ minecraft {
             workingDir = layout.projectDirectory.dir('run')
 
             systemProperty 'eventbus.api.strictRuntimeChecks', 'true'
-            systemProperty 'forge.enabledGameTestNamespaces', 'nmobs'
+            systemProperty 'forge.enabledGameTestNamespaces', 'neutralmobs'
         }
 
         register('client')
