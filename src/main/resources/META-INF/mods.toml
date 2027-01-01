@@ -1,5 +1,5 @@
 modLoader="javafml"
-loaderVersion="[46,)"
+loaderVersion="[68,)"
 
 license="All Rights Reserved"
 issueTrackerURL="https://github.com/diogomac268/Neutral-Mobs/issues"
@@ -7,14 +7,14 @@ showAsResourcePack=false
 
 [[mods]]
   modId="neutralmobs"
-  version="1.0.0"
+  version=$"{file.jarVersion}"
   displayName="Neutral Mobs"
-  updateJSONURL="https://files.minecraftforge.net/net/minecraftforge/forge/promotions_slim.json"
+  #updateJSONURL="https://files.minecraftforge.net/net/minecraftforge/forge/promotions_slim.json"
   displayURL="https://minecraftforge.net"
-  logoFile="logo.png"
+  #logoFile="logo.png"
   credits="Idk."
   authors="YepFreeze268"
   description='''
-  Mobs will only be agressive if you hit them.
+  Mobs will only be aggressive if you hit them.
   '''
   displayTest="MATCH_VERSION"
